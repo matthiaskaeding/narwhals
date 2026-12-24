@@ -4,6 +4,11 @@ downstream:
     logo_light: https://altair-viz.github.io/_static/altair-logo-light.png
     logo_dark: https://altair-viz.github.io/_static/altair-logo-light.png
 
+  - name: binscatter
+    homepage: https://github.com/matthiaskaeding/binscatter
+    logo_light: https://img.shields.io/badge/binscatter-informational?style=for-the-badge
+    logo_dark: https://img.shields.io/badge/binscatter-informational?style=for-the-badge
+
   - name: Bokeh
     homepage: https://bokeh.org/
     logo_light: https://raw.githubusercontent.com/bokeh/pm/main/assets/logos/SVG/bokeh-logo-black-text-no-padding.svg
